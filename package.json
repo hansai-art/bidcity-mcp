@@ -1,0 +1,41 @@
+{
+  "name": "bidcity-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Taiwan government tenders (政府標案): search open tenders, awards, agencies and vendors from Taiwan's Government e-Procurement System via BidCity.",
+  "type": "module",
+  "bin": {
+    "bidcity-mcp": "bin/bidcity-mcp.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "taiwan",
+    "government",
+    "procurement",
+    "tenders",
+    "open-data",
+    "政府標案",
+    "標案"
+  ],
+  "homepage": "https://bid.aieo.tw/guide/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hansai-art/bidcity-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hansai-art/bidcity-mcp/issues"
+  },
+  "license": "MIT"
+}
